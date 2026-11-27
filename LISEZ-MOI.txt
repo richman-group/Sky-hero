@@ -1,0 +1,11 @@
+SKY HERO - Application web installable (PWA)
+
+Contenu : index.html (votre prototype), manifest.json, sw.js, icones.
+Ces fichiers doivent etre mis en ligne en HTTPS (obligatoire pour l'installation).
+
+Hebergement gratuit depuis le telephone :
+1. Creez un compte sur github.com (au nom de l'entreprise).
+2. Nouveau depot public "sky-hero". Ajoutez les fichiers (Add file > Upload files).
+3. Settings > Pages > Source : branche main, dossier /root. Attendez 1 a 2 minutes.
+4. Ouvrez l'adresse https://VOTRE-NOM.github.io/sky-hero/ dans Chrome sur le Samsung.
+5. Menu de Chrome (trois points) > Installer l'application (ou Ajouter a l'ecran d'accueil).
