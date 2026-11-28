@@ -147,5 +147,6 @@ function showModal(title,body){document.getElementById('modal').innerHTML=`<butt
 function closeModal(){document.getElementById('modalwrap').style.display='none'}
 function publishPost(){let inp=document.getElementById('postInput');if(!inp||!inp.value.trim()){showToast('Écrivez un message avant de publier.');return}let feed=document.getElementById('feed');let a=document.createElement('article');a.className='panel post';a.innerHTML=`<div class="post-head"><div class="avatar">SH</div><div><strong>Utilisateur SKY</strong><small>À l’instant · Publication locale de démonstration</small></div></div><p></p><div class="post-actions"><button onclick="showToast('Vous aimez cette publication')">♡ J’aime</button><button onclick="showToast('Commentaires — aperçu')">◯ Commenter</button><button onclick="showToast('Publication partagée')">↗ Partager</button></div>`;a.querySelector('p').textContent=inp.value;feed.prepend(a);inp.value='';showToast('Publication ajoutée à cette démonstration.')}
 </script>
+<script src="auth.js"></script>
 <script>if("serviceWorker"in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body></html>
